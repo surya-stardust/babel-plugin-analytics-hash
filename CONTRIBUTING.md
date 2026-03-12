@@ -5,7 +5,7 @@ Thanks for your interest in contributing.
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/babel-plugin-analytics-hash.git
+git clone https://github.com/surya-stardust/babel-plugin-analytics-hash.git
 cd babel-plugin-analytics-hash
 npm install
 ```

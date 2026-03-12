@@ -25,13 +25,13 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/babel-plugin-analytics-hash.git"
+    "url": "https://github.com/surya-stardust/babel-plugin-analytics-hash.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/babel-plugin-analytics-hash/issues"
+    "url": "https://github.com/surya-stardust/babel-plugin-analytics-hash.git/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/babel-plugin-analytics-hash#readme",
-  "author": "",
+  "homepage": "https://github.com/surya-stardust/babel-plugin-analytics-hash.git#readme",
+  "author": "surya",
   "license": "MIT",
   "peerDependencies": {
     "@babel/core": "^7.0.0"
