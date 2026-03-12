@@ -1,0 +1,46 @@
+{
+  "name": "babel-plugin-analytics-hash",
+  "version": "0.1.0",
+  "description": "Auto-generate stable, structural analytics IDs for JSX elements at build time",
+  "main": "src/index.js",
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "babel-plugin",
+    "analytics",
+    "tracking",
+    "data-attributes",
+    "jsx",
+    "react",
+    "tagging",
+    "data-testid",
+    "gtm",
+    "adobe-analytics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/babel-plugin-analytics-hash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/babel-plugin-analytics-hash/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/babel-plugin-analytics-hash#readme",
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@babel/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@babel/preset-react": "^7.18.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

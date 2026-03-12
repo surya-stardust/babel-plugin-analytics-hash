@@ -1,0 +1,5 @@
+node_modules/
+analytics-manifest.json
+*.log
+.DS_Store
+coverage/

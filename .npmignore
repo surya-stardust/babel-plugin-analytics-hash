@@ -1,0 +1,6 @@
+test/
+examples/
+.gitignore
+.github/
+analytics-manifest.json
+analytics-tags.json
